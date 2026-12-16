@@ -1,0 +1,76 @@
+Problem:
+Represent course prerequisites as a graph and find the learning sequence starting from Programming Basics.
+
+Chosen Algorithm:
+Breadth-First Search (BFS)
+
+Data Structure:
+Directed Graph, Adjacency List, Queue and HashSet.
+
+Reason:
+A directed graph represents dependency relationships between courses.
+ An adjacency list stores connected courses efficiently. A queue supports level-by-level traversal, and a HashSet prevents repeated visits.
+
+Course Graph:
+
+             Programming Basics
+                /          \
+               v            v
+             Java         Python
+               |            |
+               v            v
+        Data Structures  Machine Learning
+               |
+               v
+           Algorithms
+
+Adjacency List:
+
+    Programming Basics -> Java, Python
+    Java -> Data Structures
+    Python -> Machine Learning
+    Data Structures -> Algorithms
+    Machine Learning -> Empty
+    Algorithms -> Empty
+
+Pseudocode:
+
+    BEGIN
+        Create graph using adjacency list
+        Create empty Queue
+        Create empty HashSet visited
+
+        ADD "Programming Basics" to Queue
+        ADD "Programming Basics" to visited
+
+        WHILE Queue is not empty
+            current = REMOVE front element
+            Display current
+
+            FOR each neighbor of current
+                IF neighbor is not visited
+                    ADD neighbor to visited
+                    ADD neighbor to Queue
+                END IF
+            END FOR
+        END WHILE
+    END
+
+Output:
+
+    Programming Basics
+    Java
+    Python
+    Data Structures
+    Machine Learning
+    Algorithms
+
+Time Complexity:
+O(V + E), because each vertex and edge is visited once.
+
+ 
+
+V = Number of courses (6)
+E = Number of prerequisite relationships (5)
+
+  

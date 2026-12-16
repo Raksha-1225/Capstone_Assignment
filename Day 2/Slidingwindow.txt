@@ -1,0 +1,55 @@
+Problem:
+Find the maximum sum of student IDs among any three consecutive student records.
+
+Chosen Algorithm:
+Fixed-Size Sliding Window
+
+Data Structure:
+Array
+
+Reason:
+An array allows easy access to consecutive elements. Sliding window avoids calculating the sum of every window from scratch by removing the outgoing element and adding the incoming element.
+
+Input:
+
+    Student IDs:
+    105, 103, 111, 101, 108, 104, 112,
+    102, 109, 106, 110, 107, 103, 108
+
+    Window size (k) = 3
+
+Pseudocode:
+
+    BEGIN
+        k = 3
+        sum = 0
+
+        FOR i = 0 TO k - 1
+            sum = sum + id[i]
+        END FOR
+
+        maxSum = sum
+
+        FOR i = k TO n - 1
+            sum = sum - id[i - k] + id[i]
+
+            IF sum > maxSum
+                maxSum = sum
+            END IF
+        END FOR
+
+        Display maxSum
+    END
+
+Output:
+Maximum Sum = 326
+
+Window: 109, 106, 110 gives 325.
+Maximum window: 108, 104, 112 gives 324.
+Maximum window: 106, 110, 107 gives 323.
+
+Time Complexity:
+O(n), because the array is traversed once.
+
+Space Complexity:
+O(1), because only a few variables are used.

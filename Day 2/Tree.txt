@@ -1,0 +1,44 @@
+ 
+Problem:
+Store student records in a Binary Search Tree and search for a student using their ID.
+
+Chosen Algorithm:
+Binary Search Tree Search
+
+Reason:
+A BST stores smaller IDs on the left and larger IDs on the right. 
+This helps search for students without checking every record in a balanced tree.
+
+Input: Target ID = 108
+
+Pseudocode:
+
+    BEGIN
+        Create an empty BST
+
+        FOR each student in dataset
+            INSERT student into BST
+            Ignore duplicate student IDs
+        END FOR
+
+        Read target ID
+        current = root
+
+        WHILE current != NULL
+            IF target == current.id
+                Display current student details
+                RETURN
+            ELSE IF target < current.id
+                current = current.left
+            ELSE
+                current = current.right
+            END IF
+        END WHILE
+
+        Display "Student not found"
+    END
+
+Output:
+108 Diya CSE
+
+ 

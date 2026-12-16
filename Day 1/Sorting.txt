@@ -1,0 +1,37 @@
+Problem:
+Arrange student records by ID in ascending order.
+
+Chosen Algorithm:
+Insertion Sort
+
+Reason:
+Insertion sort is simple and suitable for small datasets. It sorts records without requiring an additional array.
+
+Pseudocode:
+
+    BEGIN
+        FOR i = 1 TO n - 1
+            key = student[i]
+            j = i - 1
+
+            WHILE j >= 0 AND student[j].id > key.id
+                student[j + 1] = student[j]
+                j = j - 1
+            END WHILE
+
+            student[j + 1] = key
+        END FOR
+
+        Display sorted student records
+    END
+
+Output:
+101, 102, 103, 103, 104, 105, 106, 107, 108, 108, 109, 110, 111, 112
+
+Time Complexity:
+Best case: O(n)
+Average case: O(n²)
+Worst case: O(n²)
+
+Space Complexity:
+O(1)

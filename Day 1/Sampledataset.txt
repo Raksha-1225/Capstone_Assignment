@@ -1,0 +1,29 @@
+Day -1 - Assignment
+
+
+The dataset contains enrollment records from the CSE department.
+
+| Student ID | Name | Department |
+  
+| 105 | Akash | CSE |
+| 103 | Meera | CSE |
+| 111 | Kavin | CSE |
+| 101 | Arjun | CSE |
+| 108 | Diya | CSE |
+| 104 | Nisha | CSE |
+| 112 | Rohan | CSE |
+| 102 | Varun | CSE |
+| 109 | Ananya | CSE |
+| 106 | Sanjay | CSE |
+| 110 | Ishita | CSE |
+| 107 | Rahul | CSE |
+| 103 | Meera | CSE |
+| 108 | Diya | CSE |
+ 
+
+Problems:
+1. Learner Search – Linear Search
+2. Roster Sort – Insertion Sort
+3. Duplicate Enrollment Detection – Adjacent Comparison
+
+ 

@@ -1,0 +1,36 @@
+Problem:
+Find repeated student IDs to avoid duplicate attendance and incorrect student counts.
+
+Chosen Algorithm:
+Adjacent Comparison
+
+Reason:
+After sorting, duplicate student IDs appear next to each other. Comparing neighboring records detects duplicates without additional storage.
+
+Pseudocode:
+
+    BEGIN
+        Sort student records using Insertion Sort
+        Set found = false
+
+        FOR i = 0 TO n - 2
+            IF student[i].id == student[i + 1].id
+                Display "Duplicate:" and student[i] details
+                found = true
+            END IF
+        END FOR
+
+        IF found == false
+            Display "No duplicates"
+        END IF
+    END
+
+Output:
+Duplicate: 103 Meera CSE
+Duplicate: 108 Diya CSE
+
+Time Complexity:
+Adjacent comparison: O(n) 
+
+Space Complexity:
+O(1)

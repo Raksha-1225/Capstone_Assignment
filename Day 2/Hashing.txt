@@ -1,0 +1,37 @@
+Problem:
+Identify repeated student IDs in the enrollment dataset.
+
+Chosen Algorithm:
+Hashing
+
+Reason:
+HashSet stores only unique values. It helps detect duplicate student IDs without sorting the dataset.
+
+Pseudocode:
+
+    BEGIN
+        Create empty HashSet seen
+        Set found = false
+
+        FOR each student in dataset
+            IF seen contains student.id
+                Display "Duplicate:" and student details
+                found = true
+            ELSE
+                ADD student.id to seen
+            END IF
+        END FOR
+
+        IF found == false
+            Display "No duplicates"
+        END IF
+    END
+
+Output:
+Duplicate: 103 Meera CSE
+Duplicate: 108 Diya CSE
+
+Time Complexity:
+O(n) average case
+
+ 

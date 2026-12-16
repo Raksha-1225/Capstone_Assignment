@@ -1,0 +1,42 @@
+DAY 2 - ASSIGNMENT
+
+Student Dataset
+
+| Student ID | Name | Department |
+ 
+| 105 | Akash | CSE |
+| 103 | Meera | CSE |
+| 111 | Kavin | CSE |
+| 101 | Arjun | CSE |
+| 108 | Diya | CSE |
+| 104 | Nisha | CSE |
+| 112 | Rohan | CSE |
+| 102 | Varun | CSE |
+| 109 | Ananya | CSE |
+| 106 | Sanjay | CSE |
+| 110 | Ishita | CSE |
+| 107 | Rahul | CSE |
+| 103 | Meera | CSE |
+| 108 | Diya | CSE |
+
+
+Entity List:
+
+| Entity | Attributes |
+ 
+| Student | Student ID, Name, Department |
+| Course | Course ID, Course Name |
+| Enrollment | Enrollment ID, Student ID, Course ID |
+| Prerequisite | Course ID, Prerequisite Course ID |
+
+
+Data Structure Decisions:
+
+| Data Structure | Purpose | Reason |
+| Array | Store student records | Suitable for a fixed-size dataset |
+| Binary Search Tree | Search student IDs | Supports ordered searching |
+| HashSet | Detect duplicate records | Stores unique values |
+| Graph | Manage course prerequisites | Represents relationships between courses |
+| Queue | Perform BFS | Processes nodes in FIFO order |
+ 
+

@@ -1,0 +1,37 @@
+Problem:
+Find a student by ID and display the student details.
+
+Chosen Algorithm:
+Linear Search
+
+Reason:
+The dataset is unsorted. Linear search checks each student ID one by one without requiring sorting.
+
+Input:
+104
+
+Pseudocode:
+
+    BEGIN
+        Read target student ID
+
+        FOR i = 0 TO n - 1
+            IF student[i].id == target
+                Display student[i] details
+                RETURN
+            END IF
+        END FOR
+
+        Display "Student not found"
+    END
+
+Output:
+104 Nisha CSE
+
+Time Complexity:
+Best case: O(1)
+Average case: O(n)
+Worst case: O(n)
+
+Space Complexity:
+O(1)
