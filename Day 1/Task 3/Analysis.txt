@@ -1,0 +1,96 @@
+SET 3 - HOSPITAL APPOINTMENT DESK
+
+TASK 1 - PATIENT SEARCH
+
+Approach: Linear Search and Binary Search.
+Data Structure: Array of Patient objects.
+
+Both algorithms perform 1,000 searches on
+20,000 patient records.
+
+Time Complexity:
+Linear Search: O(n)
+Binary Search: O(log n)
+Extra Space: O(1) for both.
+
+Binary search is efficient for sorted patient records.
+
+
+TASK 2 - APPOINTMENT SORTING
+
+Approach: Selection Sort and Quick Sort.
+Data Structure: Array of Appointment objects.
+
+Higher urgency is given priority.
+For equal urgency, earlier arrival comes first.
+
+Original: Arun, Meera, Kavin, Diya, Priya
+
+Pass 1: Diya, Meera, Kavin, Arun, Priya
+Pass 2: Diya, Meera, Kavin, Arun, Priya
+Pass 3: Diya, Meera, Priya, Arun, Kavin
+Pass 4: Diya, Meera, Priya, Arun, Kavin
+
+Selection Sort:
+Time: O(n^2)
+Extra Space: O(1)
+
+Quick Sort:
+Average Time: O(n log n)
+Worst Time: O(n^2)
+Extra Space: O(log n) average, O(n) worst.
+
+Both algorithms are generally unstable.
+
+
+TASK 3 - DOUBLE BOOKING
+
+Data Structure: HashSet.
+
+Key: Patient ID + Date + Appointment Slot.
+
+If the key already exists, it is a double booking.
+
+Duplicate: Patient 101 at 09:00.
+
+Expected Time Complexity: O(n)
+Space Complexity: O(n)
+
+HashSet avoids repeated list scanning.
+
+
+TASK 4 - STACK AND QUEUE
+
+Queue manages walk-in patient tokens using FIFO.
+Stack maintains recently viewed patients using LIFO.
+
+Both are implemented manually using arrays.
+
+Manual operation Time Complexity: O(1)
+Space Complexity: O(n)
+
+
+TASK 5 - APPOINTMENT SCHEDULING
+
+Approach: Greedy and Dynamic Programming.
+
+Greedy selects the earliest-finishing appointment.
+DP considers including or excluding each appointment.
+
+Selected Appointments:
+B, C, D, E
+
+Maximum Appointments: 4
+
+DP Table: 0, 1, 1, 2, 3, 4
+
+Time Complexity:
+Greedy: O(n log n), including sorting.
+DP: O(n^2) worst case.
+
+Space Complexity:
+Greedy Selection: O(1)
+DP: O(n)
+
+Both approaches find the optimal number of
+non-overlapping appointments.
